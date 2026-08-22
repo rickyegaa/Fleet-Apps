@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: #F8FAFC;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #D7DEE7 transparent;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #D7DEE7;
+  border-radius: 999px;
+}
+
+:focus-visible {
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.kode-chip {
+  font-family: 'IBM Plex Mono', monospace;
+  letter-spacing: 0.02em;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #3B82F6, #8B5CF6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* SweetAlert2 theming to match the app's light, rounded, modern look */
+.swal2-popup.fm-swal {
+  border-radius: 1.25rem;
+  font-family: 'Inter', sans-serif;
+  box-shadow: 0 2px 4px rgba(15, 23, 42, 0.06), 0 8px 24px rgba(15, 23, 42, 0.10);
+}
+.swal2-popup.fm-swal .swal2-title {
+  font-family: 'Space Grotesk', sans-serif;
+  color: #0F172A;
+  font-size: 1.15rem;
+}
+.swal2-popup.fm-swal .swal2-html-container {
+  color: #475569;
+  font-size: 0.9rem;
+}
+.fm-swal-confirm {
+  background: #3B82F6 !important;
+  border-radius: 0.65rem !important;
+  padding: 0.55rem 1.15rem !important;
+  font-weight: 500 !important;
+  box-shadow: none !important;
+}
+.fm-swal-confirm.fm-swal-danger {
+  background: #EF4444 !important;
+}
+.fm-swal-cancel {
+  background: #F1F5F9 !important;
+  color: #0F172A !important;
+  border-radius: 0.65rem !important;
+  padding: 0.55rem 1.15rem !important;
+  font-weight: 500 !important;
+  box-shadow: none !important;
+}
+.fm-swal-toast {
+  border-radius: 0.85rem !important;
+  box-shadow: 0 2px 4px rgba(15, 23, 42, 0.06), 0 8px 24px rgba(15, 23, 42, 0.10) !important;
+}

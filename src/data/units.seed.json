@@ -1,0 +1,614 @@
+[
+  {
+    "kodeAlat": "7K07TRK020",
+    "kodeEquipment": "2000016266",
+    "namaUnit": "KLT T 01",
+    "noPolisi": "P 8207 VR",
+    "jenis": "TRUK",
+    "operator": "WAGIMAN",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK028",
+    "kodeEquipment": "2000016274",
+    "namaUnit": "KLT T 02",
+    "noPolisi": "P 8209 VR",
+    "jenis": "TRUK",
+    "operator": "RUSDI",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK021",
+    "kodeEquipment": "2000016267",
+    "namaUnit": "KLT T 03",
+    "noPolisi": "P 8210 VR",
+    "jenis": "TRUK",
+    "operator": "ANDIK P",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK022",
+    "kodeEquipment": "2000016268",
+    "namaUnit": "KLT T 04",
+    "noPolisi": "P 8211 VR",
+    "jenis": "TRUK",
+    "operator": "FADIL",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK003",
+    "kodeEquipment": "2000016249",
+    "namaUnit": "KLT T 05",
+    "noPolisi": "P 8381 QB",
+    "jenis": "TRUK",
+    "operator": "KUSDI",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK008",
+    "kodeEquipment": "2000016254",
+    "namaUnit": "KLT T 06",
+    "noPolisi": "P 8395 QB",
+    "jenis": "TRUK",
+    "operator": "NUR CAHYONO",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK007",
+    "kodeEquipment": "2000016253",
+    "namaUnit": "KLT T 07",
+    "noPolisi": "P 8396 QB",
+    "jenis": "TRUK",
+    "operator": null,
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK011",
+    "kodeEquipment": "2000016257",
+    "namaUnit": "KLT T 08",
+    "noPolisi": "P 8354 QB",
+    "jenis": "TRUK",
+    "operator": "EKO WIDODO",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK006",
+    "kodeEquipment": "2000016252",
+    "namaUnit": "KLT T 09",
+    "noPolisi": "P 8401 QB",
+    "jenis": "TRUK",
+    "operator": null,
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK023",
+    "kodeEquipment": "2000016269",
+    "namaUnit": "KLT T 10",
+    "noPolisi": "P 8407 QB",
+    "jenis": "TRUK",
+    "operator": "AHMAD ZAINI",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK024",
+    "kodeEquipment": "2000016270",
+    "namaUnit": "KLT T 11",
+    "noPolisi": "P 8408 QB",
+    "jenis": "TRUK",
+    "operator": "GUNTUR",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK025",
+    "kodeEquipment": "2000016271",
+    "namaUnit": "KLT T 12",
+    "noPolisi": "P 8409 QB",
+    "jenis": "TRUK",
+    "operator": "ALI",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK026",
+    "kodeEquipment": "2000016272",
+    "namaUnit": "KLT T 13",
+    "noPolisi": "P 8410 QB",
+    "jenis": "TRUK",
+    "operator": "SUGIYANTO",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK027",
+    "kodeEquipment": "2000016273",
+    "namaUnit": "KLT T 14",
+    "noPolisi": "P 8411 QB",
+    "jenis": "TRUK",
+    "operator": "SUGIONO",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK033",
+    "kodeEquipment": "2000016278",
+    "namaUnit": "KLT T 15",
+    "noPolisi": "P 8580 QB",
+    "jenis": "TRUK",
+    "operator": "RENDI",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK034",
+    "kodeEquipment": "2000016279",
+    "namaUnit": "KLT T 16",
+    "noPolisi": "P 8581 QB",
+    "jenis": "TRUK",
+    "operator": "SAHIR",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK035",
+    "kodeEquipment": "2000016280",
+    "namaUnit": "KLT T 17",
+    "noPolisi": "P 8582 QB",
+    "jenis": "TRUK",
+    "operator": "RUDI",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK036",
+    "kodeEquipment": "2000016281",
+    "namaUnit": "KLT T 18",
+    "noPolisi": "P 8583 QB",
+    "jenis": "TRUK",
+    "operator": "ABDUSALAM",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK010",
+    "kodeEquipment": "2000016256",
+    "namaUnit": "KLT T 19",
+    "noPolisi": "P 8587 QB",
+    "jenis": "TRUK",
+    "operator": "HANAFI",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK037",
+    "kodeEquipment": "2000016282",
+    "namaUnit": "KLT T 20",
+    "noPolisi": "P 8588 QB",
+    "jenis": "TRUK",
+    "operator": "ASMUNI",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK038",
+    "kodeEquipment": "2000016283",
+    "namaUnit": "KLT T 21",
+    "noPolisi": "P 8589 QB",
+    "jenis": "TRUK",
+    "operator": "SAIFUL",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK039",
+    "kodeEquipment": "2000016284",
+    "namaUnit": "KLT T 22",
+    "noPolisi": "P 8590 QB",
+    "jenis": "TRUK",
+    "operator": "DIAS",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK012",
+    "kodeEquipment": "2000016258",
+    "namaUnit": "KLT T 23",
+    "noPolisi": "P 9160 QB",
+    "jenis": "TRUK",
+    "operator": "M ROSYED",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK013",
+    "kodeEquipment": "2000016259",
+    "namaUnit": "KLT T 24",
+    "noPolisi": "P 9161 QB",
+    "jenis": "TRUK",
+    "operator": "IMAM",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK014",
+    "kodeEquipment": "2000016260",
+    "namaUnit": "KLT T 25",
+    "noPolisi": "P 9163 QB",
+    "jenis": "TRUK",
+    "operator": "SEPTA",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK015",
+    "kodeEquipment": "2000016261",
+    "namaUnit": "KLT T 26",
+    "noPolisi": "P 9164 QB",
+    "jenis": "TRUK",
+    "operator": "BAYU",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK031",
+    "kodeEquipment": "2000016277",
+    "namaUnit": "KLT T 27",
+    "noPolisi": "P 9251 QB",
+    "jenis": "TRUK",
+    "operator": "ERPAN",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK005",
+    "kodeEquipment": "2000016251",
+    "namaUnit": "KLT T 28",
+    "noPolisi": "P 9255 QB",
+    "jenis": "TRUK",
+    "operator": "PONIMAN",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK009",
+    "kodeEquipment": "2000016255",
+    "namaUnit": "KLT T 29",
+    "noPolisi": "P 9256 QB",
+    "jenis": "TRUK",
+    "operator": "ABD. QODIR",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK004",
+    "kodeEquipment": "2000016250",
+    "namaUnit": "KLT T 30",
+    "noPolisi": "P 9257 QB",
+    "jenis": "TRUK",
+    "operator": null,
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK032",
+    "kodeEquipment": "2000016248",
+    "namaUnit": "KLT T 31",
+    "noPolisi": "P 9258 QB",
+    "jenis": "TRUK",
+    "operator": "SANUSI",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK016",
+    "kodeEquipment": "2000016262",
+    "namaUnit": "KLT D 01",
+    "noPolisi": "P 9165 QB",
+    "jenis": "TRUK",
+    "operator": "DIDIT",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK017",
+    "kodeEquipment": "2000016263",
+    "namaUnit": "KLT D 02",
+    "noPolisi": "P 9166 QB",
+    "jenis": "TRUK",
+    "operator": "ANDIK",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK018",
+    "kodeEquipment": "2000016264",
+    "namaUnit": "KLT D 03",
+    "noPolisi": "P 9246 QB",
+    "jenis": "TRUK",
+    "operator": "PONIDI",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK019",
+    "kodeEquipment": "2000016265",
+    "namaUnit": "KLT D 04",
+    "noPolisi": "P 9250 QB",
+    "jenis": "TRUK",
+    "operator": "HAMID",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK029",
+    "kodeEquipment": "2000016275",
+    "namaUnit": "KLT D 05",
+    "noPolisi": "P 9254 QB",
+    "jenis": "TRUK",
+    "operator": "HASAN",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07TRK030",
+    "kodeEquipment": "2000016276",
+    "namaUnit": "KLT D 06",
+    "noPolisi": "P 9280 QB",
+    "jenis": "TRUK",
+    "operator": "SUGENG",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07CAR005",
+    "kodeEquipment": "2000016220",
+    "namaUnit": "STRADA1",
+    "noPolisi": "P 8672 VO",
+    "jenis": "KEND DINAS",
+    "operator": "ROMI",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07CAR009",
+    "kodeEquipment": "2000016218",
+    "namaUnit": "ROCKY1",
+    "noPolisi": "P 1931 ZR",
+    "jenis": "KEND DINAS",
+    "operator": "-",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07CAR008",
+    "kodeEquipment": "2000016223",
+    "namaUnit": "ROCKY2",
+    "noPolisi": "P 1932 ZR",
+    "jenis": "KEND DINAS",
+    "operator": "MULYADI",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07CAR004",
+    "kodeEquipment": "2000016222",
+    "namaUnit": "ROCKY3",
+    "noPolisi": "P 1878 VI",
+    "jenis": "KEND DINAS",
+    "operator": "ZARKASYI",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07CAR006",
+    "kodeEquipment": "2000016219",
+    "namaUnit": "ROCKY4",
+    "noPolisi": "P 1478 VX",
+    "jenis": "KEND DINAS",
+    "operator": "KUSWANTORO",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07CAR003",
+    "kodeEquipment": "2000016221",
+    "namaUnit": "ROCKY5",
+    "noPolisi": "P 1943 ZR",
+    "jenis": "KEND DINAS",
+    "operator": "SLAMET",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07CAR010",
+    "kodeEquipment": "2000016224",
+    "namaUnit": "STRADA2",
+    "noPolisi": "P 8717 VO",
+    "jenis": "KEND DINAS",
+    "operator": "ASIS SUPAIRI",
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "7K07CAR002",
+    "kodeEquipment": "2000016217",
+    "namaUnit": "PANTHER",
+    "noPolisi": "L 1065 WQ",
+    "jenis": "KEND DINAS",
+    "operator": null,
+    "pic": "Eko Supriadi"
+  },
+  {
+    "kodeAlat": "Column6",
+    "kodeEquipment": "Column9",
+    "namaUnit": "Column7",
+    "noPolisi": null,
+    "jenis": "LAINNYA",
+    "operator": null,
+    "pic": null
+  },
+  {
+    "kodeAlat": "7K07EXC002",
+    "kodeEquipment": "2000016239",
+    "namaUnit": "Excavator",
+    "noPolisi": null,
+    "jenis": "ALAT BERAT",
+    "operator": "YANTO",
+    "pic": "A. Sayadi"
+  },
+  {
+    "kodeAlat": "7K07GRD002",
+    "kodeEquipment": "2000016240",
+    "namaUnit": "Grader",
+    "noPolisi": null,
+    "jenis": "ALAT BERAT",
+    "operator": "ZAKI",
+    "pic": "A. Sayadi"
+  },
+  {
+    "kodeAlat": "7K07RRL001",
+    "kodeEquipment": "2000016506",
+    "namaUnit": "Vibro",
+    "noPolisi": null,
+    "jenis": "ALAT BERAT",
+    "operator": "ANDIK",
+    "pic": "A. Sayadi"
+  },
+  {
+    "kodeAlat": "7K07BDZ002",
+    "kodeEquipment": "2000016216",
+    "namaUnit": "Bulldozer",
+    "noPolisi": null,
+    "jenis": "ALAT BERAT",
+    "operator": "AGUS",
+    "pic": "A. Sayadi"
+  },
+  {
+    "kodeAlat": "7K07CNG002",
+    "kodeEquipment": "2000016225",
+    "namaUnit": "Harvester",
+    "noPolisi": null,
+    "jenis": "ALAT BERAT",
+    "operator": "HOLIK",
+    "pic": "A. Sayadi"
+  },
+  {
+    "kodeAlat": "7K07EXC003",
+    "kodeEquipment": "2000020277",
+    "namaUnit": "Wheel Crawler",
+    "noPolisi": null,
+    "jenis": "ALAT BERAT",
+    "operator": "ROBI",
+    "pic": "A. Sayadi"
+  },
+  {
+    "kodeAlat": "7K07TRC005",
+    "kodeEquipment": "2000016244",
+    "namaUnit": "KLT TR 01",
+    "noPolisi": null,
+    "jenis": "TRAKTOR",
+    "operator": "RIYANTO",
+    "pic": "Bahuri"
+  },
+  {
+    "kodeAlat": "7K07TRC007",
+    "kodeEquipment": "2000016246",
+    "namaUnit": "KLT TR 02",
+    "noPolisi": null,
+    "jenis": "TRAKTOR",
+    "operator": "FIKI",
+    "pic": "Bahuri"
+  },
+  {
+    "kodeAlat": "7K07TRC008",
+    "kodeEquipment": "2000016247",
+    "namaUnit": "KLT TR 03",
+    "noPolisi": null,
+    "jenis": "TRAKTOR",
+    "operator": "DAYAT",
+    "pic": "Bahuri"
+  },
+  {
+    "kodeAlat": "7K07TRC006",
+    "kodeEquipment": "2000016245",
+    "namaUnit": "KLT TR 04",
+    "noPolisi": null,
+    "jenis": "TRAKTOR",
+    "operator": "SUGENG",
+    "pic": "Bahuri"
+  },
+  {
+    "kodeAlat": "7K07TRC003",
+    "kodeEquipment": "2000016242",
+    "namaUnit": "KLT TR 05",
+    "noPolisi": null,
+    "jenis": "TRAKTOR",
+    "operator": "YUSRON",
+    "pic": "Bahuri"
+  },
+  {
+    "kodeAlat": "7K07TRC004",
+    "kodeEquipment": "2000016243",
+    "namaUnit": "KLT TR 06",
+    "noPolisi": null,
+    "jenis": "TRAKTOR",
+    "operator": "JUMALI",
+    "pic": "Bahuri"
+  },
+  {
+    "kodeAlat": "LU07CNG113",
+    "kodeEquipment": "Mumbul",
+    "namaUnit": "KLT G01",
+    "noPolisi": null,
+    "jenis": "LAINNYA",
+    "operator": null,
+    "pic": "Bahuri"
+  },
+  {
+    "kodeAlat": "7K07CNG014",
+    "kodeEquipment": "2000016236",
+    "namaUnit": "KLT G03",
+    "noPolisi": null,
+    "jenis": "GRABER",
+    "operator": "ANANG",
+    "pic": "Bahuri"
+  },
+  {
+    "kodeAlat": "7K07CNG010",
+    "kodeEquipment": "2000016232",
+    "namaUnit": "KLT G04",
+    "noPolisi": null,
+    "jenis": "GRABER",
+    "operator": "JEFRI",
+    "pic": "Bahuri"
+  },
+  {
+    "kodeAlat": "7K07CNG013",
+    "kodeEquipment": "2000016235",
+    "namaUnit": "KLT G05",
+    "noPolisi": null,
+    "jenis": "GRABER",
+    "operator": "HASAN",
+    "pic": "Bahuri"
+  },
+  {
+    "kodeAlat": "7K07CNG015",
+    "kodeEquipment": "2000016237",
+    "namaUnit": "KLT G06",
+    "noPolisi": null,
+    "jenis": "GRABER",
+    "operator": "RIVA",
+    "pic": "Bahuri"
+  },
+  {
+    "kodeAlat": "7K07CNG004",
+    "kodeEquipment": "2000016227",
+    "namaUnit": "KLT G07",
+    "noPolisi": null,
+    "jenis": "GRABER",
+    "operator": "ALVIN",
+    "pic": "Bahuri"
+  },
+  {
+    "kodeAlat": "7K07CNG011",
+    "kodeEquipment": "2000016233",
+    "namaUnit": "KLT G08",
+    "noPolisi": null,
+    "jenis": "GRABER",
+    "operator": "KAMAL",
+    "pic": "Bahuri"
+  },
+  {
+    "kodeAlat": "7K07CNG003",
+    "kodeEquipment": "2000016226",
+    "namaUnit": "KLT G09",
+    "noPolisi": null,
+    "jenis": "GRABER",
+    "operator": "HIDAYAT",
+    "pic": "Bahuri"
+  },
+  {
+    "kodeAlat": "7K07CNG006",
+    "kodeEquipment": "2000016228",
+    "namaUnit": "KLT G11",
+    "noPolisi": null,
+    "jenis": "GRABER",
+    "operator": "TAUFIK",
+    "pic": "Bahuri"
+  },
+  {
+    "kodeAlat": "7K07CNG007",
+    "kodeEquipment": "2000016229",
+    "namaUnit": "KLT G12",
+    "noPolisi": null,
+    "jenis": "GRABER",
+    "operator": "WAHYU ADI",
+    "pic": "Bahuri"
+  }
+]
